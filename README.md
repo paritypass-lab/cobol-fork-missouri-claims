@@ -1,5 +1,8 @@
 # Missouri Unemployment Claims Mainframe Portal
 
+Parity Pass Lab imports [Missouri Claims Mainframe App](https://github.com/zach-hopkins-henry/missouri-claims-mainframe-app) at [`70cb10ba19b6f354ef2ba40f326ba12e438f8bd6`](https://github.com/zach-hopkins-henry/missouri-claims-mainframe-app/tree/70cb10ba19b6f354ef2ba40f326ba12e438f8bd6). The upstream [MIT license](LICENSE) is retained.
+
+
 An end-to-end **IBM z/OS Mainframe + Modern Web Integration** application built with **COBOL, JCL, VSAM KSDS, Zowe CLI, TypeScript, and Express**. It ingests live monthly unemployment claims data from `data.mo.gov`, processes and indexes records in a mainframe VSAM Key-Sequenced Data Set (KSDS), and serves real-time demographic reports through an API gateway.
 
 **Live Web Portal:** [https://missouri-claims-mainframe-app.onrender.com](https://missouri-claims-mainframe-app.onrender.com)
